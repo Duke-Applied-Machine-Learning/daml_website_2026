@@ -16,11 +16,11 @@ export type TeamMember = {
 /** Everyone, in display order within each team. */
 export const members: TeamMember[] = [
   {
-    name: "Renzo Larrea",
+    name: "Aashish Cheruvu",
     team: "Exec",
     role: "Co-President",
-    photo: "renzo_larrea.jpg",
-    major: "Math, CS",
+    photo: "aashish_cheruvu.jpg",
+    major: "BME, ECE",
     year: "2028",
   },
   {
@@ -56,12 +56,12 @@ export const members: TeamMember[] = [
     year: "2028",
   },
   {
-    name: "Aashish Cheruvu",
+    name: "James Wright",
     team: "Exec",
-    role: "Data Science Director & AITP Instructor",
-    photo: "aashish_cheruvu.jpg",
-    major: "BME, ECE",
-    year: "2028",
+    role: "Data Science Director",
+    photo: "james_wright.jpg",
+    major: "Math, CS",
+    year: "2029",
   },
   {
     name: "Steve Yin",
