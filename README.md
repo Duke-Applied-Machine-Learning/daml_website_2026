@@ -42,7 +42,7 @@ the main site's `/recruitment` page. Each week can carry 0–3 optional `reading
 (title, source, description, url), which show as "Optional reading" on the AITP syllabus
 only. **Lesson videos** live in
 `src/data/aitp-videos.json`, keyed by week. A GitHub Action fills that in from
-the YouTube channel every 3 hours, for uploads titled "AITP <year> Lesson N: …"
+the YouTube channel every 3 hours, for uploads titled "AITP <year> Lesson N: …" (or "Lecture N"), in any upload order
 (setup steps in [YOUTUBE-SYNC-SETUP.md](YOUTUBE-SYNC-SETUP.md)). To add one by
 hand, add `"N": { "id", "title" }` to the file (the id is the part after
 `watch?v=`). The hero's latest-lecture player and the lesson grid

@@ -3,8 +3,10 @@
 // it yourself: YOUTUBE_API_KEY=… node scripts/sync-youtube.mjs
 //
 // An upload counts as a lesson when its title reads "AITP <year> Lesson <n>…"
-// and <year> matches aitpTerm in src/data/aitp.ts, so last year's recordings
-// never land on this year's weeks. Lesson n goes on week n. If a week has
+// ("Lecture <n>" works too) and <year> matches aitpTerm in src/data/aitp.ts, so
+// last year's recordings never land on this year's weeks. Lesson n goes on
+// week n. Every run reads the whole upload list, so a lesson posted out of
+// order (5 after 7, say) is still picked up. If a week has
 // more than one upload (a re-upload), the newest wins. Weeks the channel has
 // no video for are left as they are, so a hand-added entry survives.
 
@@ -28,7 +30,10 @@ if (!term) {
   process.exit(1);
 }
 const year = term[1];
-const lessonTitle = new RegExp(`^\\s*AITP\\s+${year}\\s+Lesson\\s+(\\d+)\\b`, "i");
+const lessonTitle = new RegExp(
+  `^\\s*AITP\\s+${year}\\s*[:\\-\u2013]?\\s*(?:Lesson|Lecture)\\s*#?\\s*(\\d+)\\b`,
+  "i",
+);
 
 // Every channel's uploads sit in a playlist whose id is the channel id with
 // "UC" swapped for "UU". Reading it costs 1 unit of the 10,000/day quota.

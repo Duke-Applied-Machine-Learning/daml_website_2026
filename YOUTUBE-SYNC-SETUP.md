@@ -39,8 +39,11 @@ can run.
 ## Good to know
 
 - **Title your lesson uploads "AITP 2026 Lesson N: …"**, for example
-  "AITP 2026 Lesson 5: Deep Learning". Lesson N goes on week N. Uploads with
-  other titles are ignored.
+  "AITP 2026 Lesson 5: Deep Learning". "Lecture N" works too. Lesson N goes
+  on week N. Uploads with other titles are ignored.
+- **Upload order doesn't matter.** Each run checks every upload on the channel,
+  so a lesson posted late (5 after 7, say) is still picked up, and the site
+  always lists lessons in week order.
 - **The year comes from `aitpTerm`** in `src/data/aitp.ts`. Update it each new
   term, or the new term's videos won't be picked up.
 - **Re-uploads:** if two uploads claim the same lesson, the newer one wins.

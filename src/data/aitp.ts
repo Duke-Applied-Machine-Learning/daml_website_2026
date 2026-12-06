@@ -4,7 +4,7 @@
  *
  * Lesson videos live in aitp-videos.json, keyed by week number. A GitHub
  * Action (.github/workflows/sync-youtube.yml) fills it in from the DAML
- * YouTube channel, matching uploads titled "AITP <year> Lesson <week>: …".
+ * YouTube channel, matching uploads titled "AITP <year> Lesson <week>: …" (or "Lecture").
  * Weeks with no entry show a placeholder on the AITP site.
  */
 import videos from "./aitp-videos.json";
